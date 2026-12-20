@@ -1,13 +1,15 @@
 # ASTRA reproducibility bundle
 
-**Anonymised repository for double-blind review.** Full author identity, institutional affiliation, and acknowledgements restored at camera-ready.
 
 This repository accompanies the paper:
 
-> **ASTRA: An Explainable Edge-and-App Decision Support Architecture for Water and Fertiliser Optimisation in Indian Smallholder Agriculture**
-> Anonymous submission
+> **ASTRA: A Decision-Traceable Edge-and-App Architecture for Irrigation Management in Indian Smallholder Agriculture**
+> Rahas Sharma
+> Kendriya Vidyalaya No. 1 Akhnoor
+> rahas.sudan10@gmail.com
 
 It contains everything a reviewer needs to independently reproduce the numerical constants and figures reported in **Section IV (Indoor Bench Characterisation)** and the **live IMD-endpoint integration of Section IV-E**.
+
 
 ---
 
