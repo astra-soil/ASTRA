@@ -4,9 +4,9 @@
 This repository accompanies the paper:
 
 > **ASTRA: A Decision-Traceable Edge-and-App Architecture for Irrigation Management in Indian Smallholder Agriculture**
-> Rahas Sharma
-> Kendriya Vidyalaya No. 1 Akhnoor
-> rahas.sudan10@gmail.com
+ Rahas Sharma
+ Kendriya Vidyalaya No. 1 Akhnoor
+ rahas.sudan10@gmail.com
 
 It contains everything a reviewer needs to independently reproduce the numerical constants and figures reported in **Section IV (Indoor Bench Characterisation)** and the **live IMD-endpoint integration of Section IV-E**.
 
